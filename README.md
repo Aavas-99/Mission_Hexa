@@ -124,7 +124,7 @@ The browser version is built with Pygbag and published to GitHub Pages:
 To build it locally, install Pygbag and run:
 
 ```bash
-python -m pip install pygbag
+python -m pip install pygbag==0.9.3
 python -m pygbag --ume_block 0 .
 ```
 
